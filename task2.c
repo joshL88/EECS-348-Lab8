@@ -19,7 +19,7 @@ double convertTemp(double temp, char type){
     }
     return temp;
 }
-char getInput(char prompt[40]){
+char getInput(const char *prompt){
     char output = '0';
     do{
         if (output != '0'){
