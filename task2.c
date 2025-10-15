@@ -25,7 +25,7 @@ char getInput(char prompt[40]){
         if (output != '0'){
             printf("\nInvalid Scale\n");
         }
-        printf(prompt);
+        printf("%s", prompt);
         scanf(" %c", &output);
     } while (!(output == 'C' || output == 'K' || output == 'F'));
     return output;
