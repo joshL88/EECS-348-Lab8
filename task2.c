@@ -2,7 +2,7 @@
 double celsius(double temp, char type){
     if (type == 'F'){
         temp -= 32;
-        temp = temp * 5/9;
+        temp = temp * 5.0/9;
     }
     else if (type == 'K'){
         temp -= 273.15;
@@ -11,7 +11,7 @@ double celsius(double temp, char type){
 }
 double convertTemp(double temp, char type){
     if (type == 'F'){
-        temp = temp * 9/5;
+        temp = temp * 9.0/5;
         temp += 32;
     }
     else if (type == 'K'){
